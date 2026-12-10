@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  body {
+    @apply min-h-screen bg-cream font-sans text-sage antialiased dark:bg-ink dark:text-cream;
+    background-image:
+      radial-gradient(38rem 38rem at 8% 0%, rgba(61, 90, 69, 0.16), transparent 60%),
+      radial-gradient(34rem 34rem at 100% 35%, rgba(200, 109, 81, 0.14), transparent 60%);
+    background-attachment: fixed;
+  }
+  button:focus-visible, input:focus-visible {
+    @apply outline-2 outline-offset-2 outline-terracotta;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply border border-white/70 bg-white/50 shadow-[0_8px_32px_rgba(61,90,69,0.12)] backdrop-blur-xl backdrop-saturate-150
+           dark:border-white/10 dark:bg-white/5 dark:shadow-none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
