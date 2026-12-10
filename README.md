@@ -4,7 +4,7 @@ I built this because I wanted a habit tracker that doesn't make me create an acc
 
 It's made with React, TypeScript, Vite and Tailwind CSS.
 
-**Live demo:** [add your link here]
+**Live demo:** []
 
 ## What it does
 
